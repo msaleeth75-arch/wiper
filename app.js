@@ -199,6 +199,27 @@ document.addEventListener('DOMContentLoaded', () => {
             openCheckout();
         });
     });
+
+    // Auto image fallback handler if images were uploaded to the root directory on GitHub instead of /assets/
+    document.querySelectorAll('img').forEach(img => {
+        if (img.complete && img.naturalWidth === 0) {
+            handleImgError(img);
+        }
+        img.addEventListener('error', function() {
+            handleImgError(this);
+        });
+    });
+
+    function handleImgError(imageEl) {
+        const currentSrc = imageEl.getAttribute('src');
+        if (currentSrc && currentSrc.startsWith('assets/')) {
+            const filename = currentSrc.substring(7);
+            if (!imageEl.getAttribute('data-fallback-tried')) {
+                imageEl.setAttribute('data-fallback-tried', 'true');
+                imageEl.src = filename;
+            }
+        }
+    }
 });
 
 // SIZE SELECTORS GENERATOR
