@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRO-FIT | Premium 3D Automotive Wiper Blades</title>
+    <meta name="description" content="Clear vision, premium performance. Engineered hybrid wiper blades for a smoother, quieter, and cleaner drive. Shop PRO-FIT and PRIME automotive wipers now.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo" id="header-logo">
+                <span class="logo-text">PRO-FIT</span>
+                <span class="logo-sub">AUTOMOTIVE</span>
+            </a>
+            
+            <nav class="navbar" id="main-navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#wipers" class="nav-link">Wipers</a>
+                <a href="#finder" class="nav-link">Find Your Size</a>
+                <a href="#prime-section" class="nav-link">PRIME</a>
+                <a href="#profit-section" class="nav-link">PRO-FIT</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="cart-drawer-toggle" aria-label="Shopping Cart">
+                    <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-badge-count">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg-glow"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">Next-Gen Hybrid Technology</div>
+                    <h1 class="hero-title">CLEAR VISION.<br><span class="text-accent">PREMIUM PERFORMANCE.</span></h1>
+                    <p class="hero-subtitle">Premium hybrid wiper blades engineered for a smoother, quieter, and cleaner drive.</p>
+                    <div class="hero-buttons">
+                        <a href="#wipers" class="btn btn-primary">SHOP WIPERS</a>
+                        <a href="#finder" class="btn btn-secondary">FIND YOUR WIPER SIZE</a>
+                    </div>
+                </div>
+                
+                <!-- 3D Showroom Display -->
+                <div class="hero-visual">
+                    <div class="visual-wrapper" id="hero-interactive-showroom">
+                        <div class="visual-card visual-card-prime">
+                            <div class="visual-card-glow"></div>
+                            <img src="assets/prime_wiper.png" alt="PRIME Wiper Blade" class="visual-img">
+                            <div class="visual-label">
+                                <h3>PRIME</h3>
+                                <p>Starting from ₹100</p>
+                            </div>
+                        </div>
+                        <div class="visual-card visual-card-profit">
+                            <div class="visual-card-glow"></div>
+                            <img src="assets/profit_wiper.jpg" alt="PRO-FIT Wiper Blade" class="visual-img">
+                            <div class="visual-label">
+                                <h3>PRO-FIT</h3>
+                                <p>Starting from ₹125</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="visual-shadow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Bar -->
+        <section class="features-bar">
+            <div class="features-container">
+                <div class="feature-bar-item">
+                    <svg class="feature-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    <span>Streak-Free Wiping</span>
+                </div>
+                <div class="feature-bar-item">
+                    <svg class="feature-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m19 9-7 7-7-7"></path></svg>
+                    <span>Aerodynamic Wind Spoiler</span>
+                </div>
+                <div class="feature-bar-item">
+                    <svg class="feature-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path></svg>
+                    <span>Ultra-Quiet Performance</span>
+                </div>
+                <div class="feature-bar-item">
+                    <svg class="feature-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    <span>Cash On Delivery</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wiper Finder Section -->
+        <section id="finder" class="finder-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Wiper Lookup</span>
+                    <h2 class="section-title">FIND YOUR WIPER SIZE</h2>
+                    <p class="section-desc">Not sure which size you need? Use our instant fitment tool below to get the recommended sizes for your vehicle.</p>
+                </div>
+
+                <div class="finder-card">
+                    <div class="finder-form">
+                        <div class="form-group">
+                            <label for="car-brand">Select Brand</label>
+                            <select id="car-brand" class="form-control">
+                                <option value="" disabled selected>Choose Car Brand</option>
+                                <!-- Populated dynamically -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="car-model">Select Model</label>
+                            <select id="car-model" class="form-control" disabled>
+                                <option value="" disabled selected>Choose Car Model</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="car-year">Select Year</label>
+                            <select id="car-year" class="form-control" disabled>
+                                <option value="" disabled selected>Choose Year</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="finder-result" id="finder-result-container" style="display: none;">
+                        <div class="result-glow"></div>
+                        <div class="result-details">
+                            <span class="result-car" id="result-car-name">Maruti Suzuki Swift (2020)</span>
+                            <div class="size-display-grid">
+                                <div class="size-display-box">
+                                    <span class="size-box-label">Driver Side</span>
+                                    <span class="size-box-value" id="driver-size-val">21″</span>
+                                </div>
+                                <div class="size-display-box">
+                                    <span class="size-box-label">Passenger Side</span>
+                                    <span class="size-box-value" id="passenger-size-val">19″</span>
+                                </div>
+                            </div>
+                            <div class="result-actions">
+                                <button class="btn btn-primary" id="btn-apply-recommended">USE THESE SIZES</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="finder-instructions">
+                        <h4>How to check your existing wiper size:</h4>
+                        <ol>
+                            <li>Use a standard measuring tape to measure the length of your wiper rubber blades from end to end.</li>
+                            <li>Wiper blades are sized in whole inches (e.g., 18″, 20″, 24″). Select the closest size.</li>
+                            <li>Note that driver-side and passenger-side wipers are usually different sizes.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Cards Showcase -->
+        <section id="wipers" class="products-section">
+            <div class="section-bg-effect"></div>
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Showroom</span>
+                    <h2 class="section-title">THE WIPER COLLECTIONS</h2>
+                    <p class="section-desc">Select a model to view specs, adjust sizes, and access the 3D interaction zone.</p>
+                </div>
+
+                <div class="products-grid">
+                    
+                    <!-- PRIME wiper card -->
+                    <div id="prime-section" class="product-card" data-product="prime">
+                        <div class="card-glow" style="background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.08) 0%, transparent 70%);"></div>
+                        <div class="product-badge">Affordable Luxury</div>
+                        
+                        <div class="product-img-container">
+                            <img src="assets/prime_wiper.png" alt="PRIME Hybrid Wiper Blade" class="product-img-card">
+                            <div class="product-shadow"></div>
+                        </div>
+
+                        <div class="product-info">
+                            <h3 class="product-title-text">PRIME</h3>
+                            <span class="product-subtitle-text">Affordable Premium Wiper</span>
+                            <p class="product-price">Starting from <span class="price-val">₹100</span></p>
+
+                            <!-- Size Selector -->
+                            <div class="size-selector-container">
+                                <label class="selector-label">Select Wiper Size:</label>
+                                <div class="size-chips" id="prime-size-chips">
+                                    <!-- Chips generated dynamically -->
+                                </div>
+                            </div>
+
+                            <ul class="features-list">
+                                <li>✓ Streak-free clean wiping</li>
+                                <li>✓ Silent gliding performance</li>
+                                <li>✓ Durable natural rubber</li>
+                                <li>✓ Direct hook easy installation</li>
+                            </ul>
+
+                            <div class="product-actions">
+                                <button class="btn btn-secondary btn-cart" data-product="prime">ADD TO CART</button>
+                                <button class="btn btn-primary btn-buy" data-product="prime">BUY NOW</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PRO-FIT wiper card -->
+                    <div id="profit-section" class="product-card card-premium" data-product="profit">
+                        <div class="card-glow" style="background: radial-gradient(circle at top left, rgba(229, 9, 20, 0.15) 0%, transparent 70%);"></div>
+                        <div class="product-badge badge-premium">Flagship Hybrid</div>
+                        
+                        <div class="product-img-container">
+                            <img src="assets/profit_wiper.jpg" alt="PRO-FIT Hybrid Wiper Blade" class="product-img-card">
+                            <div class="product-shadow"></div>
+                        </div>
+
+                        <div class="product-info">
+                            <h3 class="product-title-text text-accent">PRO-FIT</h3>
+                            <span class="product-subtitle-text">Aerodynamic Hybrid Flagship</span>
+                            <p class="product-price">Starting from <span class="price-val">₹125</span></p>
+
+                            <!-- Size Selector -->
+                            <div class="size-selector-container">
+                                <label class="selector-label">Select Wiper Size:</label>
+                                <div class="size-chips" id="profit-size-chips">
+                                    <!-- Chips generated dynamically -->
+                                </div>
+                            </div>
+
+                            <ul class="features-list">
+                                <li>✓ Advanced hybrid aerodynamic casing</li>
+                                <li>✓ Zero streaks in high speed winds</li>
+                                <li>✓ Weatherproof carbon coating rubber</li>
+                                <li>✓ Multi-adapter fitment clips included</li>
+                            </ul>
+
+                            <div class="product-actions">
+                                <button class="btn btn-secondary btn-cart" data-product="profit">ADD TO CART</button>
+                                <button class="btn btn-accent btn-buy" data-product="profit">BUY NOW</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D Interactive Experience Zone -->
+        <section class="experience-section" id="interactive-showroom-zone">
+            <div class="section-container">
+                <div class="experience-grid">
+                    
+                    <!-- 3D Viewport Box -->
+                    <div class="viewport-box">
+                        <div class="viewport-badge">3D INTERACTIVE ZONE</div>
+                        <div class="viewport-glow" id="viewport-glow-effect"></div>
+                        
+                        <div class="viewport-canvas-container" id="interactive-viewport">
+                            <img src="assets/profit_wiper.jpg" alt="Active Wiper Blade View" class="viewport-img" id="viewport-active-img">
+                            <div class="zoom-glass" id="zoom-magnifier"></div>
+                        </div>
+                        
+                        <div class="viewport-hint">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hint-icon"><path d="M12 2a10 10 0 1 0 10 10H12V2z"></path><path d="M12 2a10 10 0 0 1 10 10h-10V2z"></path></svg>
+                            Move mouse inside viewport to rotate & examine details
+                        </div>
+                    </div>
+
+                    <!-- Configurator Panel -->
+                    <div class="config-panel">
+                        <div class="config-tabs">
+                            <button class="config-tab active" data-tab-product="profit">PRO-FIT Hybrid</button>
+                            <button class="config-tab" data-tab-product="prime">PRIME Standard</button>
+                        </div>
+
+                        <div class="config-body">
+                            <h3 class="config-title" id="config-product-name">PRO-FIT Flagship Wiper</h3>
+                            <p class="config-desc" id="config-product-desc">Advanced hybrid aerodynamic design combines the performance of a flat wiper with the pressure distribution of a traditional bracket frame. Delivers streak-free clear vision in torrential rains.</p>
+                            
+                            <div class="config-options">
+                                <div class="config-group">
+                                    <span class="config-label">Active Blade Size:</span>
+                                    <div class="config-size-display" id="config-active-size">24″ (600mm)</div>
+                                </div>
+                                <div class="config-group">
+                                    <span class="config-label">Adjust Length:</span>
+                                    <div class="range-selector-wrapper">
+                                        <input type="range" min="16" max="26" value="24" class="slider-control" id="config-size-slider">
+                                        <div class="range-ticks">
+                                            <span>16″</span>
+                                            <span>18″</span>
+                                            <span>20″</span>
+                                            <span>22″</span>
+                                            <span>24″</span>
+                                            <span>26″</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="config-group">
+                                    <span class="config-label">Quantity:</span>
+                                    <div class="qty-control">
+                                        <button class="qty-btn" id="config-qty-minus">-</button>
+                                        <span class="qty-value" id="config-qty-val">1</span>
+                                        <button class="qty-btn" id="config-qty-plus">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="config-price-row">
+                                <span>TOTAL PRICE:</span>
+                                <span class="config-price" id="config-price-display">₹205</span>
+                            </div>
+
+                            <div class="config-buttons">
+                                <button class="btn btn-secondary" id="config-add-to-cart">ADD TO CART</button>
+                                <button class="btn btn-primary" id="config-buy-now">BUY NOW</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Specs & Comparison -->
+        <section class="comparison-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Comparison</span>
+                    <h2 class="section-title">PRIME VS PRO-FIT</h2>
+                    <p class="section-desc">Find the perfect match for your vehicle. Explore differences side by side.</p>
+                </div>
+
+                <div class="comparison-table-wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th class="col-prime">PRIME</th>
+                                <th class="col-profit">PRO-FIT</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="feature-name">Design Architecture</td>
+                                <td class="col-prime">Standard Hybrid Structure</td>
+                                <td class="col-profit">Aerodynamic Hybrid Spoiler Casing</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Starting Price</td>
+                                <td class="col-prime">₹100</td>
+                                <td class="col-profit">₹125</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Sizes Available</td>
+                                <td class="col-prime">16″ to 26″</td>
+                                <td class="col-profit">16″ to 26″</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Rubber Formulation</td>
+                                <td class="col-prime">Premium Natural Rubber</td>
+                                <td class="col-profit">Synthetic Carbon-Coated High Performance Rubber</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">High-Speed Performance</td>
+                                <td class="col-prime">Standard stability</td>
+                                <td class="col-profit">Aerodynamic zero-lift wind spoiler</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Operation Noise</td>
+                                <td class="col-prime">✓ Silent operation</td>
+                                <td class="col-profit">✓ Whisper quiet acoustic design</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Installation Adapter</td>
+                                <td class="col-prime">Standard U-Hook connector</td>
+                                <td class="col-profit">Universal adapters (Covers 99% cars)</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Lifetime Rating</td>
+                                <td class="col-prime">Up to 6 months</td>
+                                <td class="col-profit">Up to 12 months premium wear resistance</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Specs Grid -->
+                <div class="specs-grid">
+                    <div class="spec-highlight-card">
+                        <div class="spec-card-icon-wrapper">✓</div>
+                        <h4>Streak-Free Wiping</h4>
+                        <p>Special graphite coatings guarantee flawless water dispersal with no lines left behind.</p>
+                    </div>
+                    <div class="spec-highlight-card">
+                        <div class="spec-card-icon-wrapper">✓</div>
+                        <h4>Durable Rubber</h4>
+                        <p>Resistant to extreme heat, UV radiation, and heavy ozone exposure for prolonged usage.</p>
+                    </div>
+                    <div class="spec-highlight-card">
+                        <div class="spec-card-icon-wrapper">✓</div>
+                        <h4>Easy Installation</h4>
+                        <p>Pre-installed adapters ensure plug-and-play assembly onto your wiper arms within minutes.</p>
+                    </div>
+                    <div class="spec-highlight-card">
+                        <div class="spec-card-icon-wrapper">✓</div>
+                        <h4>Aerodynamic Stability</h4>
+                        <p>Vented hybrid covers minimize wind-lift and prevent high-speed vibration.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-branding">
+                <span class="footer-logo">PRO-FIT</span>
+                <p>PRO-FIT — Premium Automotive Wipers. Engineered for clear vision and performance.</p>
+                <div class="footer-contact-details">
+                    <p>Customer Support: support@pro-fitwipers.in</p>
+                    <p>Phone: +91 63644 20190</p>
+                </div>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>NAVIGATION</h4>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#wipers">Products</a>
+                    <a href="#finder">Find Your Size</a>
+                    <a href="#interactive-showroom-zone">3D config</a>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>LEGAL</h4>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Shipping Policy</a>
+                    <a href="#">Return Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PRO-FIT Wipers. All rights reserved. Built for automotive enthusiasts.</p>
+        </div>
+    </footer>
+
+    <!-- SHOPPING CART SLIDE OUT DRAWER -->
+    <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>YOUR CART</h3>
+            <button class="btn-close" id="cart-drawer-close" aria-label="Close Cart">&times;</button>
+        </div>
+        
+        <div class="cart-drawer-body">
+            <!-- Dynamic Cart Items Container -->
+            <div class="cart-items" id="cart-items-container">
+                <!-- Cart items populated here -->
+                <div class="cart-empty-message" id="cart-empty-msg">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="empty-icon"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    Your cart is empty. Add premium wiper blades to get started.
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-drawer-footer" id="cart-summary-footer" style="display: none;">
+            <div class="cart-totals">
+                <span>SUBTOTAL:</span>
+                <span class="cart-subtotal-price" id="cart-subtotal">₹0</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="btn-cart-checkout">PROCEED TO CHECKOUT</button>
+        </div>
+    </aside>
+
+    <!-- CHECKOUT MODAL OVERLAY -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="checkout-modal-content">
+            <div class="modal-header">
+                <h3>SECURE CHECKOUT</h3>
+                <button class="btn-close" id="checkout-modal-close">&times;</button>
+            </div>
+            
+            <div class="checkout-modal-body">
+                <div class="checkout-grid">
+                    
+                    <!-- Checkout Form -->
+                    <form class="checkout-form" id="order-checkout-form">
+                        <h4>1. SHIPPING INFORMATION</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cust-name">Full Name *</label>
+                                <input type="text" id="cust-name" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-phone">Mobile Number *</label>
+                                <input type="tel" id="cust-phone" class="form-control" placeholder="9876543210" pattern="[0-9]{10}" title="Please enter a valid 10-digit mobile number" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="cust-address">Full Address *</label>
+                            <input type="text" id="cust-address" class="form-control" placeholder="Flat No., House/Building, Street, Landmark" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="cust-city">City *</label>
+                                <input type="text" id="cust-city" class="form-control" placeholder="Mumbai" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-state">State *</label>
+                                <input type="text" id="cust-state" class="form-control" placeholder="Maharashtra" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cust-pincode">Pincode *</label>
+                                <input type="text" id="cust-pincode" class="form-control" placeholder="400001" pattern="[0-9]{6}" title="Please enter a valid 6-digit pin code" required>
+                            </div>
+                        </div>
+
+                        <h4>2. PAYMENT OPTION</h4>
+                        <div class="payment-selector">
+                            <label class="payment-option-card active" id="payment-cod-label">
+                                <input type="radio" name="payment-method" value="COD" checked>
+                                <div class="payment-card-body">
+                                    <span class="payment-title">Cash On Delivery</span>
+                                    <span class="payment-desc">Pay cash when wipers arrive.</span>
+                                </div>
+                            </label>
+                            <label class="payment-option-card" id="payment-online-label">
+                                <input type="radio" name="payment-method" value="Online">
+                                <div class="payment-card-body">
+                                    <span class="payment-title">Online Payment</span>
+                                    <span class="payment-desc">UPI, Cards, or Netbanking.</span>
+                                </div>
+                            </label>
+                        </div>
+                    </form>
+
+                    <!-- Order Summary Box -->
+                    <div class="checkout-summary">
+                        <h4>ORDER SUMMARY</h4>
+                        <div class="summary-items-list" id="checkout-summary-items">
+                            <!-- Populated dynamically -->
+                        </div>
+                        
+                        <div class="summary-line">
+                            <span>Shipping</span>
+                            <span class="shipping-green">FREE</span>
+                        </div>
+                        <div class="summary-total-row">
+                            <span>Grand Total</span>
+                            <span class="summary-total-price" id="checkout-grand-total">₹0</span>
+                        </div>
+
+                        <div class="checkout-actions">
+                            <button type="submit" form="order-checkout-form" class="btn btn-primary btn-block" id="btn-submit-order">PLACE ORDER</button>
+                            <button type="button" class="btn btn-whatsapp btn-block" id="btn-whatsapp-order">
+                                <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.982L2 22l5.233-1.371a9.994 9.994 0 0 0 4.78 1.22h.004c5.505 0 9.99-4.478 9.99-9.985C22.007 6.476 17.519 2 12.012 2zm4.586 12.551c-.252.626-1.484 1.218-2.029 1.282-.497.06-.991.246-3.178-.65-2.631-1.079-4.309-3.766-4.44-3.94-.131-.174-.997-1.328-.997-2.532 0-1.205.626-1.796.848-2.029.223-.232.484-.29.645-.29.161 0 .322.001.463.008.148.007.348-.056.545.422.203.49.696 1.696.757 1.818.061.122.102.264.02.428-.081.162-.122.26-.244.4-.122.14-.258.312-.367.42-.122.12-.25.25-.107.496.143.246.637 1.047 1.374 1.702.952.846 1.751 1.11 2.005 1.237.254.127.402.106.553-.068.151-.174.646-.75.819-1.006.173-.256.347-.215.586-.127.239.088 1.52.716 1.782.846.262.13.436.196.5.305.064.109.064.63-.188 1.256z"></path></svg>
+                                ORDER VIA WHATSAPP
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ORDER CONFIRMATION / SUCCESS MODAL -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="success-modal-content">
+            <div class="success-header">
+                <div class="success-icon-badge">✓</div>
+                <h3>ORDER PLACED SUCCESSFULLY!</h3>
+            </div>
+            
+            <div class="success-body">
+                <p>Thank you for shopping with PRO-FIT. Your order has been registered and is being processed.</p>
+                
+                <div class="success-order-box">
+                    <div class="success-row">
+                        <span>Order ID:</span>
+                        <strong id="success-order-id">#PF-178668</strong>
+                    </div>
+                    <div class="success-row">
+                        <span>Estimated Delivery:</span>
+                        <strong id="success-delivery-date">Within 3-5 Business Days</strong>
+                    </div>
+                    <div class="success-row">
+                        <span>Payment Method:</span>
+                        <strong id="success-payment-method">Cash On Delivery</strong>
+                    </div>
+                </div>
+
+                <div class="success-address-box">
+                    <strong>Deliver to:</strong>
+                    <p id="success-cust-details">John Doe, +91 9876543210</p>
+                    <p id="success-cust-address">Flat 101, building B, Mumbai, Maharashtra - 400001</p>
+                </div>
+
+                <button class="btn btn-primary btn-block" id="btn-success-close">CONTINUE SHOPPING</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
